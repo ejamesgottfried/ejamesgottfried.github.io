@@ -3,302 +3,94 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>James Gottfried | Engineering Portfolio</title>
-<meta name="description" content="Engineering portfolio of Edward James Gottfried, Computer Engineering at Brown University: embedded systems, sensors, FPGA design, optics and deep learning research.">
+<title>James Gottfried, engineering portfolio</title>
+<meta name="description" content="Projects by Edward James Gottfried, Computer Engineering at Brown University: embedded systems, sensors, FPGA design, optics and deep learning research.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<header class="hero">
-<div class="wrap">
-<p class="eyebrow">Engineering portfolio</p>
-<h1>Edward James Gottfried</h1>
-<p class="sub">Computer Engineering (Sc.B.), Brown University, Class of 2028</p>
-<p class="intro">I build embedded systems, sensors and hardware, mostly for health and the human body. Projects are listed with the most substantial first, each with photos, demo videos and what I did myself.</p>
-<div class="links">
-<a href="mailto:edward_gottfried@brown.edu">edward_gottfried@brown.edu</a>
-<a href="https://github.com/ejamesgottfried">github.com/ejamesgottfried</a>
-<a href="https://www.linkedin.com/in/e-j-gottfried">linkedin.com/in/e-j-gottfried</a>
-</div>
-</div>
+<header class="top">
+<h1>James Gottfried</h1>
+<p class="intro">Computer engineering student at Brown University, class of 2028. I build sensors, embedded systems and hardware, mostly for health and the human body. Here is what I have made, with the most substantial work first.</p>
+<p class="contact"><a href="mailto:edward_gottfried@brown.edu">edward_gottfried@brown.edu</a><a href="https://github.com/ejamesgottfried">GitHub</a><a href="https://www.linkedin.com/in/e-j-gottfried">LinkedIn</a></p>
 </header>
-
-<nav class="nav" aria-label="Projects">
-<div class="wrap">
-<a href="#octa-research">OCTA research</a>
-<a href="#fall-detector">Fall detector</a>
-<a href="#emg-claw">EMG claw</a>
-<a href="#fpga">FPGA design</a>
-<a href="#optics">Optics</a>
-<a href="#cubesat">CubeSat</a>
-<a href="#pedometer">Pedometer</a>
-<a href="#uv-meter">UV meter</a>
-<a href="#heart-rate">Heart rate monitor</a>
-<a href="#now">Now</a>
-</div>
+<nav class="sheet" aria-label="Projects">
+<a class="tile" href="#octa-research"><img src="media/thumbs/octa.jpg" alt="" loading="lazy"><span class="tname">Retinal vessel segmentation for Alzheimer’s detection</span><span class="tshort">Deep learning research on retinal images</span></a><a class="tile" href="#fall-detector"><img src="media/thumbs/fall.jpg" alt="" loading="lazy"><span class="tname">Wearable impact and fall detector</span><span class="tshort">Sensor project for an intro engineering course</span></a><a class="tile" href="#emg-claw"><img src="media/thumbs/emg.jpg" alt="" loading="lazy"><span class="tname">EMG-controlled claw</span><span class="tshort">A claw driven by forearm muscle signals</span></a><a class="tile" href="#fpga"><img src="media/thumbs/fpga.jpg" alt="" loading="lazy"><span class="tname">FPGA digital design</span><span class="tshort">Four SystemVerilog designs on a DE10 board</span></a><a class="tile" href="#optics"><img src="media/thumbs/optics.jpg" alt="" loading="lazy"><span class="tname">Optical system design</span><span class="tshort">An imaging relay and a scanning microscope path</span></a><a class="tile" href="#cubesat"><img src="media/thumbs/cubesat.jpg" alt="" loading="lazy"><span class="tname">CubeSat board assembly and testing</span><span class="tshort">Reflow soldering and testing satellite boards</span></a><a class="tile" href="#pedometer"><img src="media/thumbs/ped.jpg" alt="" loading="lazy"><span class="tname">Pedometer</span><span class="tshort">Step counting from an IMU</span></a><a class="tile" href="#uv-meter"><img src="media/thumbs/uv.jpg" alt="" loading="lazy"><span class="tname">UV index meter</span><span class="tshort">A UV sensor add-on for a course project</span></a><a class="tile" href="#heart-rate"><img src="media/thumbs/hr.jpg" alt="" loading="lazy"><span class="tname">Heart rate monitor</span><span class="tshort">Heart rate and SpO2 from a pulse oximeter</span></a>
 </nav>
-
 <main>
-
-<section class="project" id="octa-research">
-<div class="wrap">
-<p class="eyebrow">Research · Lee Lab, Brown University · Feb 2025 to present</p>
-<h2>Retinal vessel segmentation for Alzheimer’s detection</h2>
-<ul class="tags"><li>Python</li><li>PyTorch</li><li>HPC (SLURM)</li><li>Docker</li><li>OCTA imaging</li></ul>
-<p class="summary">Undergraduate research assistant studying whether segmenting the blood vessels in retinal OCTA (optical coherence tomography angiography) images makes it easier to detect Alzheimer’s disease and mild cognitive impairment.</p>
-<div class="detail">
-<div>
-<h3>What I built</h3>
-<ul>
-<li>A classical baseline (adaptive thresholding plus morphology) and a U-Net for vessel segmentation</li>
-<li>TogUNet, a configurable PyTorch U-Net where skip connections, attention gates, residual shortcuts and squeeze-and-excitation modules can each be switched on or off, so one codebase can test many architectures</li>
-</ul>
+<section class="project wide" id="octa-research">
+<header class="phead"><h2>Retinal vessel segmentation for Alzheimer’s detection</h2><p class="meta">Lee Lab, Brown University<br>Feb 2025 to present</p></header>
+<div class="pbody"><div class="ptext"><p class="lead">I study whether segmenting the blood vessels in retinal OCTA (optical coherence tomography angiography) images makes Alzheimer’s disease and mild cognitive impairment easier to detect.</p><h3>What I built</h3><ul><li>A classical baseline (adaptive thresholding plus morphology) and a U-Net for vessel segmentation.</li><li>TogUNet, a configurable PyTorch U-Net where skip connections, attention gates, residual shortcuts and squeeze-and-excitation blocks can each be switched on or off, so one codebase tests many architectures.</li></ul><h3>What I found</h3><ul><li>The U-Net beat the classical baseline by a wide margin: Dice 0.774 vs 0.641 on raw images.</li><li>A 50-run ablation (5 variants, 2 preprocessing conditions, 5-fold cross-validation) on Brown’s HPC cluster showed residual connections were the only addition that helped, by about 0.6 Dice points. Attention and SE did not.</li><li>I presented the work as a poster.</li></ul><p class="tools">Tools: Python, PyTorch, SLURM, Docker</p></div><div class="pmedia"><div class="row" style="max-width:781px">
+<figure style="flex:3.5510 1 0;"><img class="fig" src="media/leelab-segmentation.jpg" alt="Four panels: input OCTA image, ground truth vessels, classical segmentation, U-Net segmentation" loading="lazy" style="aspect-ratio:3.5510"><figcaption>Input OCTA image, ground truth, classical result and U-Net result.</figcaption></figure>
 </div>
-<div>
-<h3>What I found</h3>
-<ul>
-<li>The U-Net beat the classical baseline by a wide margin (Dice 0.77 vs 0.64 to 0.68)</li>
-<li>A 50-run ablation (5 variants, 2 conditions, 5-fold cross-validation) on Brown’s HPC cluster showed residual connections were the only addition that helped, raising Dice by about 0.6 points; attention and SE did not</li>
-<li>Presented the work as a poster</li>
-</ul>
+<div class="row" style="max-width:1202px">
+<figure style="flex:1.5826 1 0;"><img class="fig" src="media/leelab-architecture.jpg" alt="U-Net diagram with optional attention gates and residual and SE blocks" loading="lazy" style="aspect-ratio:1.5826"><figcaption>TogUNet architecture. The dots and diamonds mark the optional residual, SE and attention blocks.</figcaption></figure>
+<figure style="flex:2.0244 1 0;"><img class="fig" src="media/leelab-results.jpg" alt="Bar chart of Dice score for classical, U-Net and four variants" loading="lazy" style="aspect-ratio:2.0244"><figcaption>Dice score by method, raw and preprocessed images.</figcaption></figure>
 </div>
+<div class="row" style="max-width:345px">
+<figure style="flex:1.4981 1 0;"><img src="media/leelab-poster.jpg" alt="James standing beside his research poster" loading="lazy" style="aspect-ratio:1.4981"><figcaption>Presenting the poster.</figcaption></figure>
+</div></div></div>
+</section><section class="project side" id="fall-detector">
+<header class="phead"><h2>Wearable impact and fall detector</h2><p class="meta">Course Developer, Brown School of Engineering<br>July 2026 to present</p></header>
+<div class="pbody"><div class="ptext"><p class="lead">I’m designing a wearable impact and fall detector as a build project for Brown’s introductory engineering course, so first-year students can wire, program and test a real sensing device.</p><h3>What I did</h3><ul><li>Selected the sensors and wrote the embedded C/C++ for sensor acquisition, processing and output.</li><li>Wrote firmware that detects when the sensor freezes after a hard impact and restarts it, so the device keeps working after the event it is meant to catch.</li><li>Writing the documentation that walks students through assembly, wiring, programming, testing and troubleshooting.</li></ul><p class="tools">Tools: Embedded C/C++, microcontrollers</p></div><div class="pmedia"><div class="row" style="max-width:450px">
+<figure style="flex:1.0227 1 0;"><video src="media/fall-detector.mp4" poster="media/fall-detector.jpg" controls playsinline muted preload="metadata" style="aspect-ratio:1.0227" aria-label="Hands striking and shaking the breadboard prototype"></video><figcaption>Impact test on the breadboard prototype.</figcaption></figure>
+</div></div></div>
+</section><section class="project side" id="emg-claw">
+<header class="phead"><h2>EMG-controlled claw</h2><p class="meta">Project</p></header>
+<div class="pbody"><div class="ptext"><p class="lead">A 3D-printed robotic claw controlled by my own muscle activity.</p><h3>How it works</h3><ul><li>Three surface electrodes on my forearm pick up the EMG (muscle) signal.</li><li>A microcontroller reads the signal and drives a servo that opens and closes the claw.</li></ul><p class="tools">Tools: Arduino, C++, EMG electrodes, servo, 3D printing</p></div><div class="pmedia"><div class="row" style="max-width:383px">
+<figure style="flex:0.6844 1 0;"><video src="media/emg-claw.mp4" poster="media/emg-claw.jpg" controls playsinline muted preload="metadata" style="aspect-ratio:0.6844" aria-label="Forearm with electrodes wired to a microcontroller driving a green claw"></video><figcaption>Flexing my forearm toggles the claw.</figcaption></figure>
+</div></div></div>
+</section><section class="project side" id="fpga">
+<header class="phead"><h2>FPGA digital design</h2><p class="meta">ENGN 1630, Digital Electronics Systems Design<br>Fall 2026</p></header>
+<div class="pbody"><div class="ptext"><p class="lead">Four designs written in SystemVerilog and run on an Intel DE10-Standard FPGA board. These were course labs built to assigned specifications.</p><h3>Accumulator and clock</h3><ul><li>8-bit signed accumulator with overflow detection and a decimal 7-segment display.</li><li>1 second clock divided down from the board’s 50 MHz clock.</li></ul><h3>Piano and safe-lock</h3><ul><li>Two-octave piano that scans a 4×4 keypad matrix and divides the 50 MHz clock into square-wave tones.</li><li>Keypad safe-lock state machine with a shifting 7-segment display, a three-try lockout and an unlock tone. Videos of these two are coming soon.</li></ul><p class="tools">Tools: SystemVerilog, Intel Quartus</p></div><div class="pmedia"><div class="row" style="max-width:574px">
+<figure style="flex:0.5625 1 0;"><video src="media/fpga-accumulator.mp4" poster="media/fpga-accumulator.jpg" controls playsinline muted preload="metadata" style="aspect-ratio:0.5625" aria-label="Entering values on the board and reading the sum on the 7-segment display"></video><figcaption>Accumulator.</figcaption></figure>
+<figure style="flex:0.5625 1 0;"><video src="media/fpga-clock.mp4" poster="media/fpga-clock.jpg" controls playsinline muted preload="metadata" style="aspect-ratio:0.5625" aria-label="The board counting seconds on the 7-segment display"></video><figcaption>1 second clock.</figcaption></figure>
+</div></div></div>
+</section><section class="project wide" id="optics">
+<header class="phead"><h2>Optical system design</h2><p class="meta">ENGN 1225, Biomedical Optics<br>Fall 2026</p></header>
+<div class="pbody"><div class="ptext"><p class="lead">Two design labs, both modeled and checked in Python: an imaging relay for a microfluidic channel, and the illumination path of a laser-scanning microscope.</p><h3>Telecentric 4f imaging relay</h3><ul><li>Two catalog achromats (Thorlabs AC127-050-A and AC254-075-A) with a 5.5 mm iris as the aperture stop, magnification about −1.5.</li><li>Checked with ray tracing, a focus sweep and MTF at the center, edge and corner of the field.</li><li>Met all 12 design requirements. Worst-case MTF was 0.578 against a 0.50 requirement.</li></ul><h3>Scanning microscope illumination</h3><ul><li>Designed the beam expander, scan lens and tube lens relay.</li><li>Modeled it with Gaussian-beam propagation and wave-optics focal spot simulation.</li><li>Simulated focal spots of about 5 µm FWHM at the center and both ends of the scan, and estimated a 12.6 s volume scan.</li></ul><p class="tools">Tools: Python, Optiland</p></div><div class="pmedia"><div class="row" style="max-width:1114px">
+<figure style="flex:2.1592 1 0;"><img class="fig" src="media/optics-relay-layout.jpg" alt="Ray diagram of the two-lens relay" loading="lazy" style="aspect-ratio:2.1592"><figcaption>Relay: ray layout.</figcaption></figure>
+<figure style="flex:2.2472 1 0;"><img class="fig" src="media/optics-mtf.jpg" alt="Focus sweep and MTF curves" loading="lazy" style="aspect-ratio:2.2472"><figcaption>Relay: focus sweep and MTF across the field.</figcaption></figure>
 </div>
-<div class="stats">
-<div class="stat"><b>0.774</b><span>U-Net Dice on raw images</span></div>
-<div class="stat"><b>0.641</b><span>Classical baseline Dice on raw images</span></div>
-<div class="stat"><b>50</b><span>training runs in the ablation study</span></div>
+<div class="row" style="max-width:946px">
+<figure style="flex:1.4400 1 0;"><img class="fig" src="media/optics-scan-design.jpg" alt="Folded layout and Gaussian beam radius plot" loading="lazy" style="aspect-ratio:1.4400"><figcaption>Microscope: layout and beam radius along the path.</figcaption></figure>
+<figure style="flex:1.6744 1 0;"><img class="fig" src="media/optics-spots.jpg" alt="Three simulated focal spots with profiles" loading="lazy" style="aspect-ratio:1.6744"><figcaption>Microscope: simulated focal spots across the scan.</figcaption></figure>
+</div></div></div>
+</section><section class="project wide" id="cubesat">
+<header class="phead"><h2>CubeSat board assembly and testing</h2><p class="meta">Brown Space Engineering<br>Sept 2026 to present</p></header>
+<div class="pbody"><div class="ptext"><p class="lead">I reflow-solder surface-mount components onto boards for the team’s CubeSat and help test the finished boards. Teammates designed the boards; my part is assembly and testing.</p><h3>Boards I assembled</h3><ul><li>Burn wire board, electrical power system (EPS) board and compute board.</li></ul><h3>Testing</h3><ul><li>Burn wire test: checked that the board cuts the line.</li><li>Battery testing: checked the pack voltages.</li></ul><p class="tools">Tools: SMD reflow soldering, bench testing</p></div><div class="pmedia"><div class="row" style="max-width:936px">
+<figure style="flex:0.7500 1 0;"><img src="media/bse-burnwire-board.jpg" alt="Assembled burn wire board" loading="lazy" style="aspect-ratio:0.7500"><figcaption>Burn wire board.</figcaption></figure>
+<figure style="flex:0.7500 1 0;"><img src="media/bse-eps.jpg" alt="Assembled electrical power system board" loading="lazy" style="aspect-ratio:0.7500"><figcaption>EPS board.</figcaption></figure>
+<figure style="flex:0.7500 1 0;"><img src="media/bse-compute.jpg" alt="Compute board after reflow" loading="lazy" style="aspect-ratio:0.7500"><figcaption>Compute board.</figcaption></figure>
+<figure style="flex:0.7500 1 0;"><img src="media/bse-burnwire-test.jpg" alt="Burn wire board on the bench during a test" loading="lazy" style="aspect-ratio:0.7500"><figcaption>Burn wire test.</figcaption></figure>
 </div>
-<div class="media one">
-<figure><img src="media/leelab-segmentation.jpg" alt="Input OCTA image, ground truth vessels, classical segmentation and U-Net segmentation side by side" loading="lazy"><figcaption>Input OCTA image, ground truth, classical result and U-Net result.</figcaption></figure>
-</div>
-<div class="media figs">
-<figure><img src="media/leelab-architecture.jpg" alt="TogUNet architecture: encoder and decoder with optional attention gates, residual shortcuts and SE blocks" loading="lazy"><figcaption>TogUNet architecture, with the optional attention, residual and SE blocks marked.</figcaption></figure>
-<figure><img src="media/leelab-results.jpg" alt="Bar chart of Dice score by method on the ROSE-1 dataset" loading="lazy"><figcaption>Dice score by method, raw and preprocessed images.</figcaption></figure>
-</div>
-<div class="media photos">
-<figure><img class="wide" src="media/leelab-poster.jpg" alt="James presenting his OCTA segmentation poster" loading="lazy"><figcaption>Presenting the poster.</figcaption></figure>
-</div>
-</div>
+<div class="row" style="max-width:858px">
+<figure style="flex:1.3339 1 0;"><img src="media/bse-battery-test.jpg" alt="Battery pack under test" loading="lazy" style="aspect-ratio:1.3339"><figcaption>Battery testing.</figcaption></figure>
+<figure style="flex:1.4875 1 0;"><img src="media/bse-cubesat.jpg" alt="Finished CubeSat with solar panels" loading="lazy" style="aspect-ratio:1.4875"><figcaption>The team’s finished CubeSat.</figcaption></figure>
+</div></div></div>
+</section><section class="project side" id="pedometer">
+<header class="phead"><h2>Pedometer</h2><p class="meta">Personal project</p></header>
+<div class="pbody"><div class="ptext"><p class="lead">A handheld step counter built around an MPU6050 IMU.</p><h3>Step detection</h3><ul><li>Combines all three acceleration axes into one signal.</li><li>Smooths the signal, then finds peaks and valleys.</li><li>A dynamic threshold separates real steps from random arm motion.</li></ul><p class="tools">Tools: Arduino, C++, MPU6050</p></div><div class="pmedia"><div class="row" style="max-width:463px">
+<figure style="flex:0.8276 1 0;"><video src="media/pedometer.mp4" poster="media/pedometer.jpg" controls playsinline muted preload="metadata" style="aspect-ratio:0.8276" aria-label="Walking across a room holding the breadboard pedometer"></video><figcaption>Walking test with the counter in hand.</figcaption></figure>
+</div></div></div>
+</section><section class="project side" id="uv-meter">
+<header class="phead"><h2>UV index meter</h2><p class="meta">Course Developer, Brown School of Engineering</p></header>
+<div class="pbody"><div class="ptext"><p class="lead">An Arduino prototype that reads a UV sensor and shows the raw reading and UV index on an LCD. I built it as a possible add-on to a soil moisture sensor project for the course I develop.</p><p class="tools">Tools: Arduino, C++, LCD</p></div><div class="pmedia"><div class="row" style="max-width:315px">
+<figure style="flex:0.5625 1 0;"><video src="media/uv-meter.mp4" poster="media/uv-meter.jpg" controls playsinline muted preload="metadata" style="aspect-ratio:0.5625" aria-label="Holding the breadboard UV meter outside with the LCD showing a reading"></video><figcaption>Reading UV outdoors.</figcaption></figure>
+</div></div></div>
+</section><section class="project side" id="heart-rate">
+<header class="phead"><h2>Heart rate monitor</h2><p class="meta">Project</p></header>
+<div class="pbody"><div class="ptext"><p class="lead">A microcontroller reads a MAX30102 pulse oximeter and shows heart rate and blood oxygen (SpO2) on a display.</p><p class="tools">Tools: Arduino, C++, MAX30102</p></div><div class="pmedia"><div class="row" style="max-width:315px">
+<figure style="flex:0.5625 1 0;"><img src="media/heart-rate.jpg" alt="Breadboard heart rate monitor with a finger on the sensor" loading="lazy" style="aspect-ratio:0.5625"><figcaption>Finger on the MAX30102 sensor.</figcaption></figure>
+</div></div></div>
 </section>
-
-<section class="project" id="fall-detector">
-<div class="wrap">
-<p class="eyebrow">Course Developer · Brown School of Engineering · July 2026 to present</p>
-<h2>Wearable impact and fall detector</h2>
-<ul class="tags"><li>Embedded C/C++</li><li>Microcontrollers</li><li>Sensor acquisition</li><li>Technical writing</li></ul>
-<p class="summary">I’m designing a wearable impact and fall detector as a build project for Brown’s introductory engineering course, so first-year students can wire, program and test a real sensing device.</p>
-<div class="detail">
-<div>
-<h3>What I did</h3>
-<ul>
-<li>Selected the sensors and wrote the embedded C/C++ for sensor acquisition, processing and output</li>
-<li>Wrote firmware that detects when the sensor freezes after a hard impact and restarts it, so the device keeps working after the event it is meant to catch</li>
-</ul>
-</div>
-<div>
-<h3>For students</h3>
-<ul>
-<li>Writing documentation that walks students through assembly, wiring, programming, testing and troubleshooting</li>
-</ul>
-</div>
-</div>
-<div class="media vids">
-<figure><video src="media/fall-detector.mp4" poster="media/fall-detector.jpg" controls playsinline muted preload="none"></video><figcaption>Impact test on the prototype.</figcaption></figure>
-</div>
-</div>
+<section class="project now" id="now">
+<header class="phead"><h2>Also working on</h2></header>
+<div class="pbody"><div class="ptext"><p class="lead">I’m on the compute team of Brown Open Silicon’s 8-bit-quant chip, a ternary AI accelerator targeting the GF180 process. I joined in September 2026 and am learning the design.</p></div></div>
 </section>
-
-<section class="project" id="emg-claw">
-<div class="wrap">
-<p class="eyebrow">Biosignals · Project</p>
-<h2>EMG-controlled claw</h2>
-<ul class="tags"><li>Arduino</li><li>C++</li><li>EMG</li><li>Servo control</li><li>3D printing</li></ul>
-<p class="summary">A 3D-printed robotic claw controlled by my own muscle activity.</p>
-<div class="detail">
-<div>
-<h3>How it works</h3>
-<ul>
-<li>Three surface electrodes on the forearm pick up the EMG (muscle) signal</li>
-<li>A microcontroller reads the signal and drives a servo that opens and closes the claw</li>
-</ul>
-</div>
-</div>
-<div class="media vids">
-<figure><video src="media/emg-claw.mp4" poster="media/emg-claw.jpg" controls playsinline muted preload="none"></video><figcaption>Flexing my forearm toggles the claw.</figcaption></figure>
-</div>
-</div>
-</section>
-
-<section class="project" id="fpga">
-<div class="wrap">
-<p class="eyebrow">ENGN 1630 Digital Electronics Systems Design · Fall 2026</p>
-<h2>FPGA digital design</h2>
-<ul class="tags"><li>SystemVerilog</li><li>Intel Quartus</li><li>DE10-Standard</li><li>State machines</li></ul>
-<p class="summary">Four digital designs written in SystemVerilog and run on an Intel DE10-Standard FPGA board.</p>
-<div class="detail">
-<div>
-<h3>Accumulator and clock</h3>
-<ul>
-<li>8-bit signed accumulator with overflow detection and a decimal 7-segment display</li>
-<li>1 second clock divided down from the board’s 50 MHz clock</li>
-</ul>
-</div>
-<div>
-<h3>Piano and safe-lock</h3>
-<ul>
-<li>Two-octave piano that scans a 4×4 keypad matrix and divides the 50 MHz clock into square-wave tones</li>
-<li>Keypad safe-lock state machine with a shifting 7-segment display, a three-try lockout and an unlock tone</li>
-</ul>
-</div>
-</div>
-<p class="honest">These were course labs built to assigned specifications.</p>
-<div class="media vids">
-<figure><video src="media/fpga-accumulator.mp4" poster="media/fpga-accumulator.jpg" controls playsinline muted preload="none"></video><figcaption>Accumulator.</figcaption></figure>
-<figure><video src="media/fpga-clock.mp4" poster="media/fpga-clock.jpg" controls playsinline muted preload="none"></video><figcaption>1 second clock.</figcaption></figure>
-<figure><div class="soon">Piano demo video coming soon</div><figcaption>Keypad piano.</figcaption></figure>
-<figure><div class="soon">Safe-lock demo video coming soon</div><figcaption>Safe-lock.</figcaption></figure>
-</div>
-</div>
-</section>
-
-<section class="project" id="optics">
-<div class="wrap">
-<p class="eyebrow">ENGN 1225 Biomedical Optics · Fall 2026</p>
-<h2>Optical system design</h2>
-<ul class="tags"><li>Python</li><li>Optiland</li><li>Ray tracing</li><li>Gaussian beams</li><li>MTF analysis</li></ul>
-<p class="summary">Two design labs: an imaging relay for a microfluidic channel, and the illumination path of a laser-scanning microscope. Both were modeled and checked in Python.</p>
-<div class="detail">
-<div>
-<h3>Lab 1: telecentric 4f imaging relay</h3>
-<ul>
-<li>Two-lens relay built from catalog achromats (Thorlabs AC127-050-A and AC254-075-A) with a 5.5 mm iris as the aperture stop, magnification about −1.5</li>
-<li>Checked with ray tracing, a focus sweep and MTF at the center, edge and corner of the field</li>
-<li>Met all 12 design requirements; worst-case MTF 0.578 against a 0.50 requirement</li>
-</ul>
-</div>
-<div>
-<h3>Lab 2: scanning microscope illumination</h3>
-<ul>
-<li>Designed the beam expander, scan lens and tube lens relay</li>
-<li>Modeled it with Gaussian-beam propagation and wave-optics focal spot simulation</li>
-<li>Simulated focal spots of about 5 µm FWHM at the center and both ends of the scan; estimated a 12.6 s volume scan</li>
-</ul>
-</div>
-</div>
-<div class="media figs">
-<figure><img src="media/optics-relay-layout.jpg" alt="Ray layout of the 4f relay" loading="lazy"><figcaption>Lab 1: ray layout of the relay.</figcaption></figure>
-<figure><img src="media/optics-mtf.jpg" alt="Focus sweep and MTF curves at center, edge and corner of the field" loading="lazy"><figcaption>Lab 1: focus sweep and MTF across the field.</figcaption></figure>
-<figure><img src="media/optics-scan-design.jpg" alt="Folded optical layout and Gaussian beam radius along the illumination path" loading="lazy"><figcaption>Lab 2: illumination layout and beam radius along the path.</figcaption></figure>
-<figure><img src="media/optics-spots.jpg" alt="Simulated focal spots at the center and both ends of the scan" loading="lazy"><figcaption>Lab 2: simulated focal spots across the scan.</figcaption></figure>
-</div>
-</div>
-</section>
-
-<section class="project" id="cubesat">
-<div class="wrap">
-<p class="eyebrow">Brown Space Engineering · Sept 2026 to present</p>
-<h2>CubeSat board assembly and testing</h2>
-<ul class="tags"><li>SMD reflow soldering</li><li>Bench testing</li><li>Multimeter</li></ul>
-<p class="summary">I reflow-solder surface-mount components onto boards for the team’s CubeSat and help test the finished boards.</p>
-<div class="detail">
-<div>
-<h3>Boards I assembled</h3>
-<ul>
-<li>Burn wire board, electrical power system (EPS) board and compute board</li>
-</ul>
-</div>
-<div>
-<h3>Testing</h3>
-<ul>
-<li>Burn wire test: checked that the board cuts the line</li>
-<li>Battery testing: checked the pack voltages</li>
-</ul>
-</div>
-</div>
-<p class="honest">The boards were designed by teammates. My part was assembly and testing.</p>
-<div class="media photos">
-<figure><img src="media/bse-burnwire-board.jpg" alt="Assembled burn wire board" loading="lazy"><figcaption>Burn wire board.</figcaption></figure>
-<figure><img src="media/bse-eps.jpg" alt="Assembled electrical power system board" loading="lazy"><figcaption>Electrical power system board.</figcaption></figure>
-<figure><img src="media/bse-compute.jpg" alt="Compute board after reflow" loading="lazy"><figcaption>Compute board.</figcaption></figure>
-<figure><img src="media/bse-burnwire-test.jpg" alt="Burn wire board on the bench during a test" loading="lazy"><figcaption>Burn wire test.</figcaption></figure>
-<figure><img class="wide" src="media/bse-battery-test.jpg" alt="Battery pack under test" loading="lazy"><figcaption>Battery testing.</figcaption></figure>
-<figure><img class="wide" src="media/bse-cubesat.jpg" alt="The team’s finished CubeSat" loading="lazy"><figcaption>The team’s finished CubeSat.</figcaption></figure>
-</div>
-</div>
-</section>
-
-<section class="project" id="pedometer">
-<div class="wrap">
-<p class="eyebrow">Motion sensing · Personal project</p>
-<h2>Pedometer</h2>
-<ul class="tags"><li>Arduino</li><li>C++</li><li>MPU6050 IMU</li><li>Signal processing</li></ul>
-<p class="summary">A handheld step counter built around an MPU6050 IMU.</p>
-<div class="detail">
-<div>
-<h3>Step detection</h3>
-<ul>
-<li>Combines all three acceleration axes into one signal</li>
-<li>Smooths the signal, then finds peaks and valleys</li>
-<li>Uses a dynamic threshold to separate real steps from random arm motion</li>
-</ul>
-</div>
-</div>
-<div class="media vids">
-<figure><video src="media/pedometer.mp4" poster="media/pedometer.jpg" controls playsinline muted preload="none"></video><figcaption>Walking test with the counter in hand.</figcaption></figure>
-</div>
-</div>
-</section>
-
-<section class="project" id="uv-meter">
-<div class="wrap">
-<p class="eyebrow">Course Developer · Brown School of Engineering</p>
-<h2>UV index meter</h2>
-<ul class="tags"><li>Arduino</li><li>C++</li><li>UV sensor</li><li>LCD</li></ul>
-<p class="summary">An Arduino prototype that reads a UV sensor and shows the raw reading and UV index on an LCD. I built it as a possible add-on to a soil moisture sensor project for the course I develop.</p>
-<div class="media vids">
-<figure><video src="media/uv-meter.mp4" poster="media/uv-meter.jpg" controls playsinline muted preload="none"></video><figcaption>Reading UV outdoors.</figcaption></figure>
-</div>
-</div>
-</section>
-
-<section class="project" id="heart-rate">
-<div class="wrap">
-<p class="eyebrow">Biosignals · Project</p>
-<h2>Heart rate monitor</h2>
-<ul class="tags"><li>Arduino</li><li>C++</li><li>MAX30102</li><li>I2C</li></ul>
-<p class="summary">A microcontroller reads a MAX30102 pulse oximeter and shows heart rate and blood oxygen (SpO2) on a display.</p>
-<div class="media vids">
-<figure><img src="media/heart-rate.jpg" alt="Heart rate monitor on a breadboard with a finger on the MAX30102 sensor" loading="lazy"><figcaption>Finger on the MAX30102 sensor.</figcaption></figure>
-</div>
-</div>
-</section>
-
-<section class="now" id="now">
-<div class="wrap">
-<p class="eyebrow">Now</p>
-<h2>What I’m working on</h2>
-<div class="cards">
-<div class="card"><h3>Brown Open Silicon</h3><p>Compute team member on the 8-bit-quant chip, a ternary AI accelerator targeting the GF180 process. I joined in September 2026 and am learning the design.</p></div>
-<div class="card"><h3>Course development</h3><p>Finishing the impact and fall detector build and its documentation for Brown’s introductory engineering course.</p></div>
-</div>
-</div>
-</section>
-
 </main>
-
-<footer>
-<div class="wrap">
-<p>Edward James Gottfried · Brown University, Computer Engineering</p>
-<div class="links">
-<a href="mailto:edward_gottfried@brown.edu">edward_gottfried@brown.edu</a>
-<a href="https://github.com/ejamesgottfried">GitHub</a>
-<a href="https://www.linkedin.com/in/e-j-gottfried">LinkedIn</a>
-</div>
-</div>
-</footer>
-
+<footer><p>Edward James Gottfried, Brown University</p><p class="contact"><a href="mailto:edward_gottfried@brown.edu">edward_gottfried@brown.edu</a><a href="https://github.com/ejamesgottfried">GitHub</a><a href="https://www.linkedin.com/in/e-j-gottfried">LinkedIn</a></p></footer>
 </body>
 </html>
