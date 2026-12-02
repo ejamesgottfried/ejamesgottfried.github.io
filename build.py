@@ -39,7 +39,7 @@ PROJECTS = [
 
  dict(id="fall-detector", title="Wearable impact and fall detector",
       where="Course Developer, Brown School of Engineering", when="July 2026 to present", layout="side",
-      thumb="fall.jpg", short="Sensor project for an intro engineering course",
+      thumb="fall.svg", short="Sensor project for an intro engineering course",
       lead="I’m designing a wearable impact and fall detector as a build project for Brown’s introductory engineering course, so first-year students can wire, program and test a real sensing device.",
       parts=[("What I did", ["Selected the sensors and wrote the embedded C/C++ for sensor acquisition, processing and output.",
                              "Wrote firmware that detects when the sensor freezes after a hard impact and restarts it, so the device keeps working after the event it is meant to catch.",
@@ -48,7 +48,7 @@ PROJECTS = [
       rows=[(440, [V("fall-detector.mp4", "Impact test on the breadboard prototype.", "Hands striking and shaking the breadboard prototype")])]),
 
  dict(id="emg-claw", title="EMG-controlled claw", where="Project", when="", layout="side",
-      thumb="emg.jpg", short="A claw driven by forearm muscle signals",
+      thumb="emg.svg", short="A claw driven by forearm muscle signals",
       lead="A 3D-printed robotic claw controlled by my own muscle activity.",
       parts=[("How it works", ["Three surface electrodes on my forearm pick up the EMG (muscle) signal.",
                                "A microcontroller reads the signal and drives a servo that opens and closes the claw."])],
@@ -56,7 +56,7 @@ PROJECTS = [
       rows=[(560, [V("emg-claw.mp4", "Flexing my forearm toggles the claw.", "Forearm with electrodes wired to a microcontroller driving a green claw")])]),
 
  dict(id="fpga", title="FPGA digital design", where="ENGN 1630, Digital Electronics Systems Design", when="Fall 2026", layout="wide",
-      thumb="fpga.jpg", short="Four SystemVerilog designs on a DE10 board",
+      thumb="fpga.svg", short="Four SystemVerilog designs on a DE10 board",
       lead="Four designs written in SystemVerilog and run on an Intel DE10-Standard FPGA board. These were course labs built to assigned specifications.",
       parts=[("Accumulator and clock", ["8-bit signed accumulator with overflow detection and a decimal 7-segment display.",
                                         "1 second clock divided down from the board’s 50 MHz clock."]),
@@ -97,7 +97,7 @@ PROJECTS = [
                    I("bse-cubesat.jpg", "The team’s finished CubeSat.", "Finished CubeSat with solar panels")])]),
 
  dict(id="pedometer", title="Pedometer", where="Personal project", when="", layout="side",
-      thumb="ped.jpg", short="Step counting from an IMU",
+      thumb="ped.svg", short="Step counting from an IMU",
       lead="A handheld step counter built around an MPU6050 IMU.",
       parts=[("Step detection", ["Combines all three acceleration axes into one signal.",
                                  "Smooths the signal, then finds peaks and valleys.",
@@ -106,7 +106,7 @@ PROJECTS = [
       rows=[(560, [V("pedometer.mp4", "Walking test with the counter in hand.", "Walking across a room holding the breadboard pedometer")])]),
 
  dict(id="uv-meter", title="UV index meter", where="Course Developer, Brown School of Engineering", when="", layout="side",
-      thumb="uv.jpg", short="A UV sensor add-on for a course project",
+      thumb="uv.svg", short="A UV sensor add-on for a course project",
       lead="An Arduino prototype that reads a UV sensor and shows the raw reading and UV index on an LCD. I built it as a possible add-on to a soil moisture sensor project for the course I develop.",
       parts=[], tools="Arduino, C++, LCD",
       rows=[(560, [V("uv-meter.mp4", "Reading UV outdoors.", "Holding the breadboard UV meter outside with the LCD showing a reading")])])

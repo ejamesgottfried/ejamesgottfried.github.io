@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <rect width="640" height="480" fill="#EAF0F2"/>
+  <!-- sun -->
+  <g transform="translate(130 120)">
+    <circle r="52" fill="#F2B233"/>
+    <g stroke="#F2B233" stroke-width="10" stroke-linecap="round">
+      <line x1="0" y1="-78" x2="0" y2="-100"/><line x1="0" y1="78" x2="0" y2="100"/><line x1="-78" y1="0" x2="-100" y2="0"/><line x1="78" y1="0" x2="100" y2="0"/>
+      <line x1="55" y1="55" x2="71" y2="71"/><line x1="-55" y1="-55" x2="-71" y2="-71"/><line x1="55" y1="-55" x2="71" y2="-71"/><line x1="-55" y1="55" x2="-71" y2="71"/>
+    </g>
+  </g>
+  <!-- UV rays -->
+  <g stroke="#7B4FD6" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M210 175 q12 -10 24 0 t24 0 t24 0 t24 0"/>
+    <path d="M200 205 q12 -10 24 0 t24 0 t24 0 t24 0 t24 0"/>
+  </g>
+  <!-- UV sensor breakout -->
+  <rect x="340" y="130" width="120" height="100" rx="8" fill="#5B3AA8"/>
+  <rect x="384" y="160" width="32" height="32" rx="4" fill="#20262E"/>
+  <circle cx="400" cy="176" r="8" fill="#B9A3F0"/>
+  <g fill="#C9A227"><circle cx="356" cy="216" r="5"/><circle cx="376" cy="216" r="5"/><circle cx="396" cy="216" r="5"/><circle cx="416" cy="216" r="5"/><circle cx="436" cy="216" r="5"/></g>
+  <!-- wires -->
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M376 221 C 376 270, 330 280, 330 300" stroke="#D2452F"/>
+    <path d="M396 221 C 396 270, 360 280, 360 300" stroke="#1C2024"/>
+    <path d="M416 221 C 416 270, 390 280, 390 300" stroke="#2F6FD2"/>
+  </g>
+  <!-- 16x2 LCD -->
+  <rect x="110" y="300" width="420" height="130" rx="8" fill="#1E5E3A"/>
+  <rect x="135" y="320" width="370" height="90" rx="4" fill="#3B57D9"/>
+  <text x="152" y="358" font-family="Courier New, monospace" font-size="30" font-weight="700" fill="#E9F0FF">Raw: 1346  Low</text>
+  <text x="152" y="396" font-family="Courier New, monospace" font-size="30" font-weight="700" fill="#E9F0FF">UV Index: 0.5</text>
+</svg>

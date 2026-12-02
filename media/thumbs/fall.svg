@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <rect width="640" height="480" fill="#ECEFF3"/>
+  <!-- acceleration trace with impact spike -->
+  <g>
+    <line x1="40" y1="330" x2="600" y2="330" stroke="#C9CFD6" stroke-width="2"/>
+    <line x1="40" y1="200" x2="600" y2="200" stroke="#D2452F" stroke-width="2" stroke-dasharray="10 8"/>
+    <path d="M40 330 l20 -4 l20 6 l20 -6 l20 5 l20 -3 l20 4 l20 -5 l16 6 l10 -40 l8 60 l6 -205 l8 250 l8 -80 l8 30 l12 -14 l16 8 l20 -4 l20 3 l20 -2 l20 2 l20 -1 l20 1 l20 0 l20 0 l20 0 l20 0" fill="none" stroke="#17694C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <!-- wearable module -->
+  <g transform="translate(420 340)">
+    <rect x="-40" y="-26" width="230" height="64" rx="32" fill="#2B3138"/>
+    <rect x="30" y="-48" width="110" height="108" rx="14" fill="#1E2328"/>
+    <rect x="44" y="-34" width="82" height="80" rx="8" fill="#17694C"/>
+    <rect x="70" y="-10" width="30" height="30" rx="3" fill="#20262E"/>
+    <circle cx="112" cy="-22" r="5" fill="#7CFC9A"/>
+  </g>
+  <!-- axes -->
+  <g stroke="#1C2024" stroke-width="4" fill="#1C2024" stroke-linecap="round">
+    <line x1="90" y1="430" x2="160" y2="430"/><path d="M160 430 l-12 -7 v14 z"/>
+    <line x1="90" y1="430" x2="90" y2="360"/><path d="M90 360 l-7 12 h14 z"/>
+    <line x1="90" y1="430" x2="48" y2="458"/><path d="M48 458 l7 -13 l7 10 z"/>
+  </g>
+</svg>

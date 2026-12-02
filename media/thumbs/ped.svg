@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <rect width="640" height="480" fill="#EDEFF2"/>
+  <!-- step signal with detected peaks -->
+  <line x1="40" y1="250" x2="600" y2="250" stroke="#C9CFD6" stroke-width="2"/>
+  <path d="M40 250 C 60 250, 70 150, 90 150 C 110 150, 120 320, 140 320 C 160 320, 170 140, 190 140 C 210 140, 220 330, 240 330 C 260 330, 270 145, 290 145 C 310 145, 320 315, 340 315 C 360 315, 370 135, 390 135 C 410 135, 420 325, 440 325 C 460 325, 470 150, 490 150 C 510 150, 520 320, 540 320 C 560 320, 570 250, 600 250" fill="none" stroke="#17694C" stroke-width="5"/>
+  <g fill="#D2452F"><circle cx="90" cy="150" r="8"/><circle cx="190" cy="140" r="8"/><circle cx="290" cy="145" r="8"/><circle cx="390" cy="135" r="8"/><circle cx="490" cy="150" r="8"/></g>
+  <line x1="40" y1="190" x2="600" y2="190" stroke="#D2452F" stroke-width="2" stroke-dasharray="10 8"/>
+  <!-- MPU6050 breakout -->
+  <rect x="70" y="360" width="110" height="80" rx="6" fill="#2F5BB7"/>
+  <rect x="108" y="384" width="34" height="34" rx="3" fill="#20262E"/>
+  <g fill="#C9A227"><circle cx="82" cy="372" r="4"/><circle cx="96" cy="372" r="4"/><circle cx="110" cy="372" r="4"/><circle cx="124" cy="372" r="4"/><circle cx="138" cy="372" r="4"/><circle cx="152" cy="372" r="4"/><circle cx="166" cy="372" r="4"/></g>
+  <!-- footprints -->
+  <g fill="#1C2024">
+    <ellipse cx="300" cy="420" rx="16" ry="28" transform="rotate(-12 300 420)"/>
+    <ellipse cx="350" cy="384" rx="16" ry="28" transform="rotate(-12 350 384)"/>
+    <ellipse cx="410" cy="420" rx="16" ry="28" transform="rotate(-12 410 420)"/>
+    <ellipse cx="460" cy="384" rx="16" ry="28" transform="rotate(-12 460 384)"/>
+    <ellipse cx="520" cy="420" rx="16" ry="28" transform="rotate(-12 520 420)"/>
+  </g>
+</svg>
