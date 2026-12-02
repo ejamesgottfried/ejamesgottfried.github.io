@@ -109,13 +109,7 @@ PROJECTS = [
       thumb="uv.jpg", short="A UV sensor add-on for a course project",
       lead="An Arduino prototype that reads a UV sensor and shows the raw reading and UV index on an LCD. I built it as a possible add-on to a soil moisture sensor project for the course I develop.",
       parts=[], tools="Arduino, C++, LCD",
-      rows=[(560, [V("uv-meter.mp4", "Reading UV outdoors.", "Holding the breadboard UV meter outside with the LCD showing a reading")])]),
-
- dict(id="heart-rate", title="Heart rate monitor", where="Project", when="", layout="side",
-      thumb="hr.jpg", short="Heart rate and SpO2 from a pulse oximeter",
-      lead="A microcontroller reads a MAX30102 pulse oximeter and shows heart rate and blood oxygen (SpO2) on a display.",
-      parts=[], tools="Arduino, C++, MAX30102",
-      rows=[(560, [I("heart-rate.jpg", "Finger on the MAX30102 sensor.", "Breadboard heart rate monitor with a finger on the sensor")])]),
+      rows=[(560, [V("uv-meter.mp4", "Reading UV outdoors.", "Holding the breadboard UV meter outside with the LCD showing a reading")])])
 ]
 
 e = html.escape
