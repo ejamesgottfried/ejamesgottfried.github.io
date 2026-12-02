@@ -5,7 +5,7 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.abspath(__file__))
 VID_SIZE = {  # width, height of each video file
     "emg-claw.mp4": (720, 1052), "fall-detector.mp4": (720, 704), "fpga-accumulator.mp4": (720, 1280),
-    "fpga-clock.mp4": (720, 1280), "pedometer.mp4": (720, 870), "uv-meter.mp4": (720, 1280),
+    "fpga-clock.mp4": (720, 1280), "fpga-piano.mp4": (720, 1280), "fpga-safelock.mp4": (720, 1280), "pedometer.mp4": (720, 870), "uv-meter.mp4": (720, 1280),
 }
 
 def ratio(name):
@@ -15,8 +15,8 @@ def ratio(name):
         w, h = Image.open(os.path.join(ROOT, "media", name)).size
     return w / h
 
-def V(name, cap, alt):  # video, poster is the same name as .jpg
-    return ("video", name, cap, alt)
+def V(name, cap, alt, sound=False):  # video, poster is the same name as .jpg
+    return ("video-sound" if sound else "video", name, cap, alt)
 
 def I(name, cap, alt, kind="photo"):
     return (kind, name, cap, alt)
@@ -55,16 +55,18 @@ PROJECTS = [
       tools="Arduino, C++, EMG electrodes, servo, 3D printing",
       rows=[(560, [V("emg-claw.mp4", "Flexing my forearm toggles the claw.", "Forearm with electrodes wired to a microcontroller driving a green claw")])]),
 
- dict(id="fpga", title="FPGA digital design", where="ENGN 1630, Digital Electronics Systems Design", when="Fall 2026", layout="side",
+ dict(id="fpga", title="FPGA digital design", where="ENGN 1630, Digital Electronics Systems Design", when="Fall 2026", layout="wide",
       thumb="fpga.jpg", short="Four SystemVerilog designs on a DE10 board",
       lead="Four designs written in SystemVerilog and run on an Intel DE10-Standard FPGA board. These were course labs built to assigned specifications.",
       parts=[("Accumulator and clock", ["8-bit signed accumulator with overflow detection and a decimal 7-segment display.",
                                         "1 second clock divided down from the board’s 50 MHz clock."]),
              ("Piano and safe-lock", ["Two-octave piano that scans a 4×4 keypad matrix and divides the 50 MHz clock into square-wave tones.",
-                                      "Keypad safe-lock state machine with a shifting 7-segment display, a three-try lockout and an unlock tone. Videos of these two are coming soon."])],
+                                      "Keypad safe-lock state machine with a shifting 7-segment display, a three-try lockout and an unlock tone."])],
       tools="SystemVerilog, Intel Quartus",
-      rows=[(500, [V("fpga-accumulator.mp4", "Accumulator.", "Entering values on the board and reading the sum on the 7-segment display"),
-                   V("fpga-clock.mp4", "1 second clock.", "The board counting seconds on the 7-segment display")])]),
+      rows=[(460, [V("fpga-accumulator.mp4", "Accumulator.", "Entering values on the board and reading the sum on the 7-segment display"),
+                   V("fpga-clock.mp4", "1 second clock.", "The board counting seconds on the 7-segment display"),
+                   V("fpga-piano.mp4", "Keypad piano (sound on).", "Playing notes on the 4x4 keypad wired to the FPGA and a speaker", True),
+                   V("fpga-safelock.mp4", "Safe-lock (sound on).", "Entering a code on the keypad while the 7-segment display shifts", True)])]),
 
  dict(id="optics", title="Optical system design", where="ENGN 1225, Biomedical Optics", when="Fall 2026", layout="wide",
       thumb="optics.jpg", short="An imaging relay and a scanning microscope path",
@@ -126,9 +128,9 @@ def media_row(height, items):
     for kind, name, cap, alt in items:
         r = ratio(name)
         style = f'flex:{r:.4f} 1 0;'
-        if kind == "video":
+        if kind.startswith("video"):
             poster = name.replace(".mp4", ".jpg")
-            m = (f'<video src="media/{name}" poster="media/{poster}" controls playsinline muted preload="metadata" '
+            m = (f'<video src="media/{name}" poster="media/{poster}" controls playsinline{"" if kind == "video-sound" else " muted"} preload="metadata" '
                  f'style="aspect-ratio:{r:.4f}" aria-label="{e(alt)}"></video>')
         else:
             cls = ' class="fig"' if kind == "fig" else ""
