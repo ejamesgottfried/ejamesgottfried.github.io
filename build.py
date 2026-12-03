@@ -96,15 +96,6 @@ PROJECTS = [
             (300, [I("bse-battery-test.jpg", "Battery testing.", "Battery pack under test"),
                    I("bse-cubesat.jpg", "The team’s finished CubeSat.", "Finished CubeSat with solar panels")])]),
 
- dict(id="pedometer", title="Pedometer", where="Personal project", when="", layout="side",
-      thumb="ped.svg", short="Step counting from an IMU",
-      lead="A handheld step counter built around an MPU6050 IMU.",
-      parts=[("Step detection", ["Combines all three acceleration axes into one signal.",
-                                 "Smooths the signal, then finds peaks and valleys.",
-                                 "A dynamic threshold separates real steps from random arm motion."])],
-      tools="Arduino, C++, MPU6050",
-      rows=[(560, [V("pedometer.mp4", "Walking test with the counter in hand.", "Walking across a room holding the breadboard pedometer")])]),
-
  dict(id="uv-meter", title="UV index meter", where="Course Developer, Brown School of Engineering", when="", layout="side",
       thumb="uv.jpg", short="A UV sensor add-on for a course project",
       lead="An Arduino prototype that reads a UV sensor and shows the raw reading and UV index on an LCD. I built it as a possible add-on to a soil moisture sensor project for the course I develop.",
